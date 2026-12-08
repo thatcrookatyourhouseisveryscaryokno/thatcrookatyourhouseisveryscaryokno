@@ -2,6 +2,12 @@ hey you i'm gabe and #watergangmarrid and cool i am dry ok now leave😂🚨🚨
 
 
 <img width="1128" height="244" alt="pony-town-_ water get gang married-stand-6-frames-blinking-padded-toy362-4x" src="https://github.com/user-attachments/assets/6a0c0442-13f1-4faa-89e3-67b24299928b" />
+
+<img width="360" height="360" alt="Flaming Skeleton riding a motorcycle Greeting Card" src="https://github.com/user-attachments/assets/8723e8b9-78e0-4eaa-9644-3e677d40fa8e" />
+<img width="736" height="552" alt="593701163368529911" src="https://github.com/user-attachments/assets/45ef1316-d2b6-47c7-a07b-f85814acedb0" />
+<img width="736" height="542" alt="126593439511489224" src="https://github.com/user-attachments/assets/23f218e7-1d6e-496c-a14a-3b09aaccfb8a" />
+
+
 <img width="584" height="517" alt="untitled (1)" src="https://github.com/user-attachments/assets/1d499e85-2b6e-4e0c-9f77-3d7c4f5699a8" />
 <img width="720" height="712" alt="598697344257523920" src="https://github.com/user-attachments/assets/e3ce55fe-6bc0-4b85-82de-161cbecdf522" />
 <img width="584" height="517" alt="untitled (2)" src="https://github.com/user-attachments/assets/63feeccd-5030-486f-a0fa-eb49f71715ac" />
