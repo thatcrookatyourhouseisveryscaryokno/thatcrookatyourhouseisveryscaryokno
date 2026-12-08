@@ -26,6 +26,13 @@ hey you i'm gabe and #watergangmarrid and cool i am dry ok now leave😂🚨🚨
 <img width="350" height="498" alt="Screenshot 2026-12-03 122508" src="https://github.com/user-attachments/assets/73adeb3b-dd6b-42c9-9f22-c890fd2b98ab" />
 <img width="385" height="236" alt="Screenshot 2026-12-05 140325" src="https://github.com/user-attachments/assets/6f69c010-b4bd-4b35-8e1a-3b225345bb9b" />
 
+<img width="736" height="698" alt="download (6)" src="https://github.com/user-attachments/assets/089df2b3-a841-4e50-8f95-c3d6c89af29a" />
+<img width="736" height="763" alt="download (5)" src="https://github.com/user-attachments/assets/8d30baa7-3377-47b5-ba27-337bd19e0194" />
+<img width="736" height="1185" alt="19 Shitty Halloween Costumes That Will Make You Say _What The Actual Fuck_" src="https://github.com/user-attachments/assets/8ab1c828-2906-4cc2-8bd2-6f719161b680" />
+<img width="736" height="965" alt="I LOVE HIMMM" src="https://github.com/user-attachments/assets/8847eb78-df33-49d4-a1ce-bafca8898748" />
+<img width="625" height="465" alt="1034913189355738205" src="https://github.com/user-attachments/assets/ac2c2aa0-15dd-4301-bd46-89ee0b89ef61" />
+<img width="736" height="829" alt="download (7)" src="https://github.com/user-attachments/assets/597f5bc1-62cf-4617-8c93-84b4e144ef87" />
+<img width="736" height="719" alt="download (8)" src="https://github.com/user-attachments/assets/9bac2666-95f0-4d0b-978e-25283cd645d6" />
 
 
 
