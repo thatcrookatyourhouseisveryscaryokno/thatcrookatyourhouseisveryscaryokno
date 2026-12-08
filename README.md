@@ -34,5 +34,16 @@ hey you i'm gabe and #watergangmarrid and cool i am dry ok now leave😂🚨🚨
 <img width="736" height="829" alt="download (7)" src="https://github.com/user-attachments/assets/597f5bc1-62cf-4617-8c93-84b4e144ef87" />
 <img width="736" height="719" alt="download (8)" src="https://github.com/user-attachments/assets/9bac2666-95f0-4d0b-978e-25283cd645d6" />
 
+
+<img width="391" height="343" alt="Screenshot 2026-12-04 162052" src="https://github.com/user-attachments/assets/8329d846-1079-45ab-8c7d-286b4d92b7be" />
+
+<img width="315" height="321" alt="Screenshot 2026-12-04 205907" src="https://github.com/user-attachments/assets/0a799a6e-2f02-444d-ad06-cc8eed362434" />
+
+
+<img width="294" height="110" alt="Screenshot 2026-12-03 124038" src="https://github.com/user-attachments/assets/59740520-358f-4fcd-abeb-d9f6f0521c48" />
+
+
+<img width="543" height="422" alt="Screenshot 2026-10-09 220246" src="https://github.com/user-attachments/assets/46fd0f1a-b39a-4e0d-be32-000b965edee7" />
+
 <img width="1128" height="244" alt="pony-town-_ water get gang married-stand-6-frames-blinking-padded-toy362-4x" src="https://github.com/user-attachments/assets/6a0c0442-13f1-4faa-89e3-67b24299928b" />
 
