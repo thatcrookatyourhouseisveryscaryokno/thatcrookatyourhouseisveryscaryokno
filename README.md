@@ -47,11 +47,31 @@ hey you i'm gabe and #watergangmarrid and cool i am dry ok now leave😂🚨🚨
 
 <img width="1128" height="244" alt="pony-town-_ water get gang married-stand-6-frames-blinking-padded-toy362-4x" src="https://github.com/user-attachments/assets/6a0c0442-13f1-4faa-89e3-67b24299928b" />
 
-
+literally all my accounts are made for pony town yes i do know the consequences of having muti acc's its necessary. my others are all fused together  anyways. 
 
 
 
 <p align="center">
 
   <details>
-<summary>test uh uh</summary> hi
+<summary>intro like and sub</summary> hi welcome to this UGLY SHITTY SUMMARY its like very nice approve of it.my name is Gabe or Watergangmarrid you saw that. i am a its/it they/them she/her he/him. i love emos very much 🤗. i tend to use emoijs alot in my text gives the words happiness. i wont fix my writing unless its ni in the same sentence if i type no wrong. i love loud music especially gabber and speedcore! basic dni i have adhd and autism :/ anyways fandom time yahhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh 
+
+fried, 
+ranfren,
+lapfox,
+nyan neko sugergirls,
+eddsworld,
+fpe,
+batim/bendy and the ink machine,
+kaiju paradise,
+mlp,
+hetalia i think or i'm larping it.
+
+ok bye see you soon you poop.
+
+
+
+https://github.com/user-attachments/assets/e30809c3-28d9-4c96-8bb9-3f8308dc84a0
+
+this isnt mine its by @baka_chan1337 on youtube.
+
