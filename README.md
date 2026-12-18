@@ -81,3 +81,7 @@ https://github.com/user-attachments/assets/e30809c3-28d9-4c96-8bb9-3f8308dc84a0
 
 this isnt mine its by @baka_chan1337 on youtube.
 
+
+
+https://github.com/user-attachments/assets/72012e70-59c2-4146-8725-d760b83d2b51
+
