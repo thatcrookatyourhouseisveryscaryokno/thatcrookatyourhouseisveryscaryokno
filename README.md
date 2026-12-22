@@ -7,6 +7,10 @@ ok just scroll all the way to the bottom for my intro 😥😥😥😥😭😭�
 <img width="1128" height="244" alt="pony-town-_ water get gang married-stand-6-frames-blinking-padded-toy362-4x" src="https://github.com/user-attachments/assets/6a0c0442-13f1-4faa-89e3-67b24299928b" />
 
 
+https://github.com/user-attachments/assets/12582834-33ef-4e90-9a84-322206112e47
+
+
+
 <img width="459" height="398" alt="Screenshot 2026-12-20 135945" src="https://github.com/user-attachments/assets/ef5ae35b-5c9c-4dff-9f6c-a702a69fd086" />
 how am i doing that
 <img width="505" height="494" alt="RobloxScreenShot20261207_202929343" src="https://github.com/user-attachments/assets/8cc56bb6-cb5a-4942-8ef9-4e3a580ee2aa" />
