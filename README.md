@@ -1,3 +1,4 @@
+
 sign/color tree okueueue💖💖💖💖💖💖💖 https://colormytree.me/2026/01M512HZME0SAEFCB6H69VWZ3G
 
 hey you i'm gabe and #watergangmarrid and cool i am dry ok now leave😂🚨🚨🚨🚨🚨
@@ -9,7 +10,7 @@ ok just scroll all the way to the bottom for my intro 😥😥😥😥😭😭�
 
 https://github.com/user-attachments/assets/12582834-33ef-4e90-9a84-322206112e47
 
-
+<img width="736" height="730" alt="439663982394724376" src="https://github.com/user-attachments/assets/4964fb68-8724-4a23-97bc-627bb14a2995" /> hopes and dreams of emo boy winning
 
 <img width="459" height="398" alt="Screenshot 2026-12-20 135945" src="https://github.com/user-attachments/assets/ef5ae35b-5c9c-4dff-9f6c-a702a69fd086" />
 how am i doing that
