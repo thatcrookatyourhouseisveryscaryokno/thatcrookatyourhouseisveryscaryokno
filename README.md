@@ -1,17 +1,12 @@
 
-sign/color tree okueueue💖💖💖💖💖💖💖 https://colormytree.me/2026/01M512HZME0SAEFCB6H69VWZ3G
 
 hey you i'm gabe and #watergangmarrid and cool i am dry ok now leave😂🚨🚨🚨🚨🚨
 
 ok just scroll all the way to the bottom for my intro 😥😥😥😥😭😭😭😭😭🧨🧨🧨🎇🎇❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥
 
 <img width="1128" height="244" alt="pony-town-_ water get gang married-stand-6-frames-blinking-padded-toy362-4x" src="https://github.com/user-attachments/assets/6a0c0442-13f1-4faa-89e3-67b24299928b" />
+<img width="600" height="570" alt="download (1)" src="https://github.com/user-attachments/assets/725a8bca-1af5-48bf-be3c-959c2062a627" />
 
-
-https://github.com/user-attachments/assets/12582834-33ef-4e90-9a84-322206112e47
-
-
-https://github.com/user-attachments/assets/4415fa30-01b8-4459-b327-308d5a7e51ec
 
 
 <img width="736" height="730" alt="439663982394724376" src="https://github.com/user-attachments/assets/4964fb68-8724-4a23-97bc-627bb14a2995" /> hopes and dreams of emo boy winning
